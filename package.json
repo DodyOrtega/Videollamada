@@ -1,0 +1,14 @@
+{
+  "name": "telemedicina",
+  "version": "1.0.0",
+  "description": "Sistema de videollamadas para telemedicina",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1",
+    "socket.io": "^4.8.3",
+    "uuid": "^9.0.0"
+  }
+}
